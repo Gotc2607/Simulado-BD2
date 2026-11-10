@@ -1032,5 +1032,309 @@ export const exams = [
         correctAnswer: "%ROWTYPE"
       }
     ]
+  },
+  {
+    id: "v4",
+    title: "Simulado 4 (V4)",
+    description: "Questões do Simulado 4 (V4) (27 questões)",
+    questions: [
+      {
+        id: 1,
+        text: "[Programação Procedural] Qual a principal característica da programação procedural?",
+        options: [
+          "Uso de objetos e classes.",
+          "Organização do código em rotinas ou funções.",
+          "Foco na interface gráfica.",
+          "Execução baseada em eventos."
+        ],
+        correctAnswer: 1
+      },
+      {
+        id: 2,
+        text: "[Programação Procedural] Como os dados são tratados na programação procedural?",
+        options: [
+          "São encapsulados nos objetos.",
+          "São separados das funções e podem ser globais.",
+          "Não existem variáveis em linguagens procedurais.",
+          "São sempre armazenados em bancos de dados."
+        ],
+        correctAnswer: 1
+      },
+      {
+        id: 3,
+        text: "[Programação Procedural] Qual destas linguagens é um exemplo clássico do paradigma procedural?",
+        options: [
+          "Java.",
+          "C.",
+          "Python.",
+          "HTML."
+        ],
+        correctAnswer: 1
+      },
+      {
+        id: 4,
+        text: "[Programação Procedural] O que é o \"escopo\" de uma variável?",
+        options: [
+          "O tamanho que ela ocupa na memória.",
+          "A parte do código onde ela pode ser acessada.",
+          "O tipo de dado que ela armazena.",
+          "O nome da variável."
+        ],
+        correctAnswer: 1
+      },
+      {
+        id: 5,
+        text: "[Programação Procedural] Na passagem de parâmetros por valor:",
+        options: [
+          "A função modifica a variável original.",
+          "A função recebe uma cópia do valor original.",
+          "Apenas o endereço de memória é passado.",
+          "Não é possível passar parâmetros por valor."
+        ],
+        correctAnswer: 1
+      },
+      {
+        id: 6,
+        text: "[Programação Procedural] Na passagem de parâmetros por referência:",
+        options: [
+          "A função modifica a variável original.",
+          "A função recebe uma cópia do valor.",
+          "Variáveis globais são obrigatoriamente usadas.",
+          "O programa encerra com erro."
+        ],
+        correctAnswer: 0
+      },
+      {
+        id: 7,
+        text: "[Programação Procedural] Qual a principal vantagem da modularização?",
+        options: [
+          "Aumentar o tamanho do código.",
+          "Reaproveitamento de código e facilidade de manutenção.",
+          "Dificultar a leitura para segurança.",
+          "Executar o código mais rápido."
+        ],
+        correctAnswer: 1
+      },
+      {
+        id: 8,
+        text: "[Programação Procedural] Variáveis locais são aquelas declaradas:",
+        options: [
+          "Fora de qualquer função.",
+          "Dentro de uma função ou bloco de código.",
+          "No início do programa.",
+          "Em um arquivo externo."
+        ],
+        correctAnswer: 1
+      },
+      {
+        id: 9,
+        text: "[Programação Procedural] Um procedimento (procedure) difere de uma função porque:",
+        options: [
+          "Não pode receber parâmetros.",
+          "Não retorna um valor ao final de sua execução.",
+          "Só pode ser chamado uma vez.",
+          "É executado infinitamente."
+        ],
+        correctAnswer: 1
+      },
+      {
+        id: 10,
+        text: "[Programação Procedural] O fluxo de execução em um programa procedural é tipicamente:",
+        options: [
+          "Aleatório.",
+          "Top-down (de cima para baixo, linha a linha).",
+          "Guiado pelo usuário.",
+          "Executado em paralelo."
+        ],
+        correctAnswer: 1
+      },
+      {
+        id: 11,
+        text: "[Programação Procedural] Qual estrutura de controle é fundamental na programação procedural para desvio condicional?",
+        options: [
+          "FOR",
+          "IF...THEN...ELSE",
+          "WHILE",
+          "GOTO"
+        ],
+        correctAnswer: 1
+      },
+      {
+        id: 12,
+        text: "[Programação Procedural] A estrutura de repetição FOR é mais adequada quando:",
+        options: [
+          "Não se sabe o número de repetições.",
+          "O número de repetições é conhecido antecipadamente.",
+          "Se deseja um loop infinito.",
+          "Há necessidade de interrupção manual do usuário."
+        ],
+        correctAnswer: 1
+      },
+      {
+        id: 13,
+        text: "[Programação Procedural] Variáveis globais devem ser usadas com cautela porque:",
+        options: [
+          "Consomem muita memória RAM.",
+          "Podem ser alteradas por qualquer parte do programa, dificultando o rastreamento de erros.",
+          "São apagadas após 5 minutos.",
+          "Só armazenam números inteiros."
+        ],
+        correctAnswer: 1
+      },
+      {
+        id: 14,
+        text: "[Programação Procedural] O que é o \"estado\" em um programa procedural?",
+        options: [
+          "A localização geográfica do servidor.",
+          "O conjunto de valores armazenados nas variáveis em um dado momento.",
+          "A linguagem de programação utilizada.",
+          "A interface gráfica."
+        ],
+        correctAnswer: 1
+      },
+      {
+        id: 15,
+        text: "[Programação Procedural] Funções recursivas na programação procedural são aquelas que:",
+        options: [
+          "Nunca terminam.",
+          "Chamam a si mesmas durante a execução.",
+          "Não recebem parâmetros.",
+          "São chamadas apenas por variáveis globais."
+        ],
+        correctAnswer: 1
+      },
+      {
+        id: 16,
+        text: "[Programação Procedural] A principal desvantagem da programação procedural em sistemas muito grandes é:",
+        options: [
+          "Lentidão na execução.",
+          "Dificuldade em gerenciar e organizar códigos extensos e complexos (código espaguete).",
+          "Impossibilidade de uso de banco de dados.",
+          "Incompatibilidade com sistemas operacionais modernos."
+        ],
+        correctAnswer: 1
+      },
+      {
+        id: 17,
+        text: "[Projeto Físico de Banco de Dados Relacional] O que descreve corretamente a etapa de Projeto Físico?",
+        options: [
+          "Criação do Diagrama Entidade-Relacionamento.",
+          "Tradução do modelo lógico para estruturas de armazenamento específicas de um SGBD.",
+          "Levantamento de requisitos com o cliente.",
+          "Criação de telas e interfaces."
+        ],
+        correctAnswer: 1
+      },
+      {
+        id: 18,
+        text: "[Projeto Físico de Banco de Dados Relacional] Qual a principal função de um Índice (Index) no projeto físico?",
+        options: [
+          "Fazer backup automático dos dados.",
+          "Acelerar a velocidade de busca e recuperação de registros em uma tabela.",
+          "Impedir a inserção de dados repetidos.",
+          "Criptografar as senhas dos usuários."
+        ],
+        correctAnswer: 1
+      },
+      {
+        id: 19,
+        text: "[Projeto Físico de Banco de Dados Relacional] Qual estrutura de dados é mais comumente usada pelos SGBDs para implementar índices?",
+        options: [
+          "Pilhas (Stacks).",
+          "Filas (Queues).",
+          "Árvores B ou B+ (B-Trees).",
+          "Arrays simples."
+        ],
+        correctAnswer: 2
+      },
+      {
+        id: 20,
+        text: "[Projeto Físico de Banco de Dados Relacional] O que é a Desnormalização controlada?",
+        options: [
+          "Apagar tabelas que não estão sendo usadas.",
+          "Introduzir redundância de dados intencionalmente para melhorar a performance de consultas específicas.",
+          "Remover todas as chaves primárias.",
+          "Ignorar as regras de negócio."
+        ],
+        correctAnswer: 1
+      },
+      {
+        id: 21,
+        text: "[Projeto Físico de Banco de Dados Relacional] O Particionamento (Partitioning) de tabelas serve para:",
+        options: [
+          "Dividir tabelas muito grandes em partes menores e mais gerenciáveis, melhorando a performance.",
+          "Separar dados de clientes homens e mulheres.",
+          "Fazer com que o banco funcione sem internet.",
+          "Diminuir o tamanho dos índices."
+        ],
+        correctAnswer: 0
+      },
+      {
+        id: 22,
+        text: "[Projeto Físico de Banco de Dados Relacional] Na escolha dos Tipos de Dados (Data Types), qual a melhor prática?",
+        options: [
+          "Usar sempre VARCHAR(MAX) para não ter erro de tamanho.",
+          "Escolher o menor tipo de dado que suporte a informação de forma segura, para economizar espaço e melhorar a performance.",
+          "Usar apenas tipos numéricos.",
+          "Deixar que o usuário escolha o tipo no momento do cadastro."
+        ],
+        correctAnswer: 1
+      },
+      {
+        id: 23,
+        text: "[Projeto Físico de Banco de Dados Relacional] O que são Views (Visões) no contexto do banco de dados físico?",
+        options: [
+          "Tabelas temporárias que são apagadas ao reiniciar o servidor.",
+          "Consultas salvas no banco de dados que agem como tabelas virtuais.",
+          "Telas do sistema onde o usuário insere dados.",
+          "Ferramentas para gerar relatórios em PDF."
+        ],
+        correctAnswer: 1
+      },
+      {
+        id: 24,
+        text: "[Projeto Físico de Banco de Dados Relacional] Um Índice Clustered (Agrupado) se diferencia de um Non-Clustered (Não-Agrupado) porque:",
+        options: [
+          "O Clustered determina a ordem física em que os dados são armazenados no disco.",
+          "O Clustered só pode ser usado em colunas de texto.",
+          "O Non-Clustered é mais rápido para tabelas pequenas.",
+          "Não há diferença prática entre eles."
+        ],
+        correctAnswer: 0
+      },
+      {
+        id: 25,
+        text: "[Projeto Físico de Banco de Dados Relacional] O uso excessivo de índices em uma tabela pode causar:",
+        options: [
+          "Lentidão em operações de inserção, atualização e exclusão (INSERT, UPDATE, DELETE).",
+          "Corrupção dos dados.",
+          "Aumento da velocidade em todas as operações.",
+          "Desligamento do servidor."
+        ],
+        correctAnswer: 0
+      },
+      {
+        id: 26,
+        text: "[Projeto Físico de Banco de Dados Relacional] O comando SQL para criar um índice é:",
+        options: [
+          "ADD INDEX",
+          "CREATE INDEX",
+          "NEW INDEX",
+          "INSERT INDEX"
+        ],
+        correctAnswer: 1
+      },
+      {
+        id: 27,
+        text: "[Projeto Físico de Banco de Dados Relacional] Qual é o objetivo do gerenciamento de Tablespaces no projeto físico?",
+        options: [
+          "Organizar e alocar o espaço físico em disco onde os objetos do banco de dados (tabelas, índices) serão armazenados.",
+          "Controlar o número máximo de usuários logados.",
+          "Limitar a quantidade de caracteres em uma coluna.",
+          "Fazer o SGBD rodar em nuvem."
+        ],
+        correctAnswer: 0
+      }
+    ]
   }
 ];
