@@ -1040,300 +1040,252 @@ export const exams = [
     questions: [
       {
         id: 1,
-        text: "[Programação Procedural] Qual a principal característica da programação procedural?",
-        options: [
-          "Uso de objetos e classes.",
-          "Organização do código em rotinas ou funções.",
-          "Foco na interface gráfica.",
-          "Execução baseada em eventos."
-        ],
+        text: "[Programação Procedural no Servidor de Banco de Dados] Os Sistemas Gerenciadores de Banco de Dados Relacionais (SGBDR) não possuem muitos recursos de programação procedural, dividindo a responsabilidade de implementações coerentes com as aplicações que utilizarão seus recursos para armazenar os dados.",
+        options: ["Verdadeiro", "Falso"],
         correctAnswer: 1
       },
       {
         id: 2,
-        text: "[Programação Procedural] Como os dados são tratados na programação procedural?",
-        options: [
-          "São encapsulados nos objetos.",
-          "São separados das funções e podem ser globais.",
-          "Não existem variáveis em linguagens procedurais.",
-          "São sempre armazenados em bancos de dados."
-        ],
+        text: "[Programação Procedural no Servidor de Banco de Dados] A possibilidade da programação procedural nos Sistemas Gerenciadores de Banco de Dados (SGBD) enriquecem e flexibilizam a sua utilização de forma muito interessante para a proteção dos dados e das regras de negócios importantes para manter a integridade no SGBD.\n\nDiante desse potencial, a linguagem procedural (PL - Procedural Languange) de cada SGBD possibilita invocar explicitamente um trigger que garanta as regras de negócios coerentes a proteção dos dados.",
+        options: ["Verdadeiro", "Falso"],
         correctAnswer: 1
       },
       {
         id: 3,
-        text: "[Programação Procedural] Qual destas linguagens é um exemplo clássico do paradigma procedural?",
+        text: "[Programação Procedural no Servidor de Banco de Dados] Imagine uma situação em que a criação de restrições de consistência e validade, que não possam ser implementadas com constraints, precisem ser garantidas pelo Sistema Gerenciador de Banco de Dados (SGBD) para assegurar o que estará sendo armazenado envolvendo algumas tabelas.\n\nSelecione qual seria o melhor recurso procedural do SGBD para garantir essa implementação.",
         options: [
-          "Java.",
-          "C.",
-          "Python.",
-          "HTML."
+          "Stored Procedure",
+          "Constraint Unique",
+          "Function",
+          "Trigger"
         ],
-        correctAnswer: 1
+        correctAnswer: 3
       },
       {
         id: 4,
-        text: "[Programação Procedural] O que é o \"escopo\" de uma variável?",
+        text: "[Programação Procedural no Servidor de Banco de Dados] A elaboração de um TRIGGER possui características específicas a serem implementadas no servidor de banco de dados, NÃO sendo correto afirmar o que?\n\nSelecione a afirmação que está INCORRETA para o recurso de TRIGGER nos Sistemas Gerenciadores de Banco de Dados (SGBD).",
         options: [
-          "O tamanho que ela ocupa na memória.",
-          "A parte do código onde ela pode ser acessada.",
-          "O tipo de dado que ela armazena.",
-          "O nome da variável."
+          "O trigger deve ser declarado como uma function para trabalhar com parâmetros e retornar seu resultado.",
+          "O trigger é armazenado no banco de dados e pode ser composto de instruções em SQL e da linguagem procedural do SGBD.",
+          "O gatilho (trigger) pode referenciar variáveis especiais com os identificadores de correlação NEW e OLD.",
+          "Existem triggers especificas para trabalharem com transações envolvendo DML e DDL do SGBD."
         ],
-        correctAnswer: 1
+        correctAnswer: 0
       },
       {
         id: 5,
-        text: "[Programação Procedural] Na passagem de parâmetros por valor:",
+        text: "[Programação Procedural no Servidor de Banco de Dados] SQL é uma linguagem de consulta estruturada, um padrão de gerenciamento de dados que interage com os principais bancos de dados baseados no modelo relacional.\n\nEm bancos de dados Cliente/Servidor, o recurso trigger permite executar tarefas relacionadas com validações, consistência de dados, restrições de acesso e rotinas de segurança, e que utiliza um bloco de códigos SQL.\n\nNesse caso, os comandos que disparam um trigger podem ser:",
         options: [
-          "A função modifica a variável original.",
-          "A função recebe uma cópia do valor original.",
-          "Apenas o endereço de memória é passado.",
-          "Não é possível passar parâmetros por valor."
+          "DROP, ALTER e REVOKE",
+          "UPDATE, DROP e ALTER",
+          "DELETE, INSERT e UPDATE",
+          "REVOKE, DELETE e INSERT"
         ],
-        correctAnswer: 1
+        correctAnswer: 2
       },
       {
         id: 6,
-        text: "[Programação Procedural] Na passagem de parâmetros por referência:",
+        text: "[Programação Procedural no Servidor de Banco de Dados] A programação procedural é uma Linguagem Estruturada em blocos, sendo o bloco um elemento fundamental para se escrever um código procedural em Stored Procedure.\n\nNeste tipo de programação no servidor de banco de dados um bloco é delimitado por quais palavras reservadas, selecione a opção correta.",
         options: [
-          "A função modifica a variável original.",
-          "A função recebe uma cópia do valor.",
-          "Variáveis globais são obrigatoriamente usadas.",
-          "O programa encerra com erro."
+          "BEGIN END;",
+          "START STOP;",
+          "OPEN CLOSE;",
+          "DECLARE EXCEPTION."
         ],
         correctAnswer: 0
       },
       {
         id: 7,
-        text: "[Programação Procedural] Qual a principal vantagem da modularização?",
+        text: "[Programação Procedural no Servidor de Banco de Dados] Analise as instruções a seguir e selecione as afirmações corretas.\nCREATE TRIGGER Acessos AFTER LOGON ON DATABASE\n BEGIN\n    INSERT INTO dadosAcesso VALUES (USER, 'Acesso');\n END;",
         options: [
-          "Aumentar o tamanho do código.",
-          "Reaproveitamento de código e facilidade de manutenção.",
-          "Dificultar a leitura para segurança.",
-          "Executar o código mais rápido."
+          "Implementa um Stored Procedure que insere dados na estrutura dadosAcesso.",
+          "Implementa um gatilho que será disparado depois da conexão com uma base de dados.",
+          "Realiza uma operação implícita mediante um evento na base de dados.",
+          "Implementa um gatilho que será disparado antes da conexão com uma base de dados."
         ],
-        correctAnswer: 1
+        correctAnswer: [1, 2]
       },
       {
         id: 8,
-        text: "[Programação Procedural] Variáveis locais são aquelas declaradas:",
+        text: "[Programação Procedural no Servidor de Banco de Dados] Considere no MySQL a existência do procedimento VERIFICAVOTO, que recebe dois parâmetros: idCandidato e nroVotos. Foi criado o trigger TRGVOTO na tabela CANDIDATO que é acionado antes da operação de INSERT e chama esse procedimento para executar a lógica de negócios com os novos idCandidato e número de votos como parâmetros.\nCREATE TRIGGER TRGVOTO x ON CANDIDATO FOR EACH ROW\nBEGIN\n  VERIFICAVOTO( y );\nEND;\nIndique a opção correta que preencheria as lacunas indicadas como x e y acima.",
         options: [
-          "Fora de qualquer função.",
-          "Dentro de uma função ou bloco de código.",
-          "No início do programa.",
-          "Em um arquivo externo."
-        ],
-        correctAnswer: 1
-      },
-      {
-        id: 9,
-        text: "[Programação Procedural] Um procedimento (procedure) difere de uma função porque:",
-        options: [
-          "Não pode receber parâmetros.",
-          "Não retorna um valor ao final de sua execução.",
-          "Só pode ser chamado uma vez.",
-          "É executado infinitamente."
-        ],
-        correctAnswer: 1
-      },
-      {
-        id: 10,
-        text: "[Programação Procedural] O fluxo de execução em um programa procedural é tipicamente:",
-        options: [
-          "Aleatório.",
-          "Top-down (de cima para baixo, linha a linha).",
-          "Guiado pelo usuário.",
-          "Executado em paralelo."
-        ],
-        correctAnswer: 1
-      },
-      {
-        id: 11,
-        text: "[Programação Procedural] Qual estrutura de controle é fundamental na programação procedural para desvio condicional?",
-        options: [
-          "FOR",
-          "IF...THEN...ELSE",
-          "WHILE",
-          "GOTO"
-        ],
-        correctAnswer: 1
-      },
-      {
-        id: 12,
-        text: "[Programação Procedural] A estrutura de repetição FOR é mais adequada quando:",
-        options: [
-          "Não se sabe o número de repetições.",
-          "O número de repetições é conhecido antecipadamente.",
-          "Se deseja um loop infinito.",
-          "Há necessidade de interrupção manual do usuário."
-        ],
-        correctAnswer: 1
-      },
-      {
-        id: 13,
-        text: "[Programação Procedural] Variáveis globais devem ser usadas com cautela porque:",
-        options: [
-          "Consomem muita memória RAM.",
-          "Podem ser alteradas por qualquer parte do programa, dificultando o rastreamento de erros.",
-          "São apagadas após 5 minutos.",
-          "Só armazenam números inteiros."
-        ],
-        correctAnswer: 1
-      },
-      {
-        id: 14,
-        text: "[Programação Procedural] O que é o \"estado\" em um programa procedural?",
-        options: [
-          "A localização geográfica do servidor.",
-          "O conjunto de valores armazenados nas variáveis em um dado momento.",
-          "A linguagem de programação utilizada.",
-          "A interface gráfica."
-        ],
-        correctAnswer: 1
-      },
-      {
-        id: 15,
-        text: "[Programação Procedural] Funções recursivas na programação procedural são aquelas que:",
-        options: [
-          "Nunca terminam.",
-          "Chamam a si mesmas durante a execução.",
-          "Não recebem parâmetros.",
-          "São chamadas apenas por variáveis globais."
-        ],
-        correctAnswer: 1
-      },
-      {
-        id: 16,
-        text: "[Programação Procedural] A principal desvantagem da programação procedural em sistemas muito grandes é:",
-        options: [
-          "Lentidão na execução.",
-          "Dificuldade em gerenciar e organizar códigos extensos e complexos (código espaguete).",
-          "Impossibilidade de uso de banco de dados.",
-          "Incompatibilidade com sistemas operacionais modernos."
-        ],
-        correctAnswer: 1
-      },
-      {
-        id: 17,
-        text: "[Projeto Físico de Banco de Dados Relacional] O que descreve corretamente a etapa de Projeto Físico?",
-        options: [
-          "Criação do Diagrama Entidade-Relacionamento.",
-          "Tradução do modelo lógico para estruturas de armazenamento específicas de um SGBD.",
-          "Levantamento de requisitos com o cliente.",
-          "Criação de telas e interfaces."
-        ],
-        correctAnswer: 1
-      },
-      {
-        id: 18,
-        text: "[Projeto Físico de Banco de Dados Relacional] Qual a principal função de um Índice (Index) no projeto físico?",
-        options: [
-          "Fazer backup automático dos dados.",
-          "Acelerar a velocidade de busca e recuperação de registros em uma tabela.",
-          "Impedir a inserção de dados repetidos.",
-          "Criptografar as senhas dos usuários."
-        ],
-        correctAnswer: 1
-      },
-      {
-        id: 19,
-        text: "[Projeto Físico de Banco de Dados Relacional] Qual estrutura de dados é mais comumente usada pelos SGBDs para implementar índices?",
-        options: [
-          "Pilhas (Stacks).",
-          "Filas (Queues).",
-          "Árvores B ou B+ (B-Trees).",
-          "Arrays simples."
+          "ABOVE - new idCandidato, new nroVotos",
+          "BEFORE - :new.idCandidato, :new.nroVotos",
+          "BEFORE - new.idCandidato, new.nroVotos",
+          "AFTER - :new.idCandidato, :new.nroVotos"
         ],
         correctAnswer: 2
       },
       {
-        id: 20,
-        text: "[Projeto Físico de Banco de Dados Relacional] O que é a Desnormalização controlada?",
+        id: 9,
+        text: "[Programação Procedural no Servidor de Banco de Dados] A Programação Procedural em um servidor de banco de dados promove algumas vantagens para o seu funcionamento coerente.\n\nSelecione somente as vantagens para o processamento do Servidor do Sistema Gerenciador de Banco de Dados (SGBD) que utiliza a Programação Procedural.",
         options: [
-          "Apagar tabelas que não estão sendo usadas.",
-          "Introduzir redundância de dados intencionalmente para melhorar a performance de consultas específicas.",
-          "Remover todas as chaves primárias.",
-          "Ignorar as regras de negócio."
+          "Suporte integral da Linguagem SQL utilizada pelo SGBD.",
+          "Definição de regras de negócio não abrangidas pelo projeto relacional no SGBD.",
+          "Melhorar performance do SGBD.",
+          "Programação procedural integrada com o SGBD."
         ],
+        correctAnswer: [0, 1, 3]
+      },
+      {
+        id: 10,
+        text: "[Programação Procedural no Servidor de Banco de Dados] Num comando de criação de um gatilho (trigger) no MySQL, nas recentes edições, há um conjunto de elementos sintáticos que podem ser utilizados para determinar quando os procedimentos devem ser acionados e quais são esses procedimentos. As possíveis combinações de \"quando x procedimento\" válidas para triggers de transações são:",
+        options: [
+          "CREATION/REMOTION combinados com READ/WRITE",
+          "AFTER/BEFORE combinados com DELETE/INSERT/UPDATE",
+          "IN/OUT combinados com CREATION/REMOTION",
+          "INIT/END combinados com INPUT/OUTPUT"
+        ],
+        correctAnswer: [1]
+      },
+      {
+        id: 11,
+        text: "[Programação Procedural no Servidor de Banco de Dados] Em programação procedural em banco de dados podemos utilizar de processamento condicional no MySQL (versão de referência 8.0). Assinale uma ou mais alternativas que estejam escritas de forma correta realmente.",
+        options: [
+          "IF (contador > 1) THEN SET NEW.quantidade = NULL; ENDIF;",
+          "IF contador > 1 THEN SET NEW.quantidade = NULL; END IF;",
+          "IF (contador > 1) SET NEW.quantidade = NULL; END IF;",
+          "IF contador > 1 SET NEW.quantidade = NULL; ENDIF;"
+        ],
+        correctAnswer: [1]
+      },
+      {
+        id: 12,
+        type: "text",
+        text: "[Programação Procedural no Servidor de Banco de Dados] A utilização de IDENTIFICADORES DE CORRELAÇÃO na implementação de Triggers no Sistema Gerenciador de Banco de Dados (SGBD) possibilita a elaboração de códigos mais eficientes por permitir manipular dados em momentos diferentes aos seus processamentos.\n\nEsses IDENTIFICADORES são tratados pelo compilador do SGBD como registros, mas realmente não são. Diante de suas características, complete a instrução a seguir escrevendo SOMENTE o IDENTIFICADOR mais correto que permite utilizar os valores anteriores a uma remoção realizada por uma Trigger.",
+        phrase: "O Identificador de Correlação dos SGBDs que permite a utilização de dados anteriores a um remoção em uma trigger é: _______.",
+        correctAnswer: "old"
+      },
+      {
+        id: 13,
+        type: "text",
+        text: "[Programação Procedural no Servidor de Banco de Dados] A programação em servidores de banco de dados pode acontecer de maneira procedural, envolvendo codificações específicas às necessidades existentes e possíveis por tal programação. Complete a afirmação abaixo, respeitando a grafia correta no SINGULAR e em INGLÊS, de qual recurso de programação é possível nestes servidores. Este recurso tem as seguintes características:\n- programado de forma procedural\n- pode receber parâmetros\n- só é acionado (executado) explicitamente.",
+        phrase: "Além das functions, os servidores de Banco de Dados também podem ser programados por _______.",
+        correctAnswer: "stored procedure"
+      },
+      {
+        id: 14,
+        type: "text",
+        text: "[Programação Procedural no Servidor de Banco de Dados] Preencha a lacuna de forma coerente com a frase a seguir que aborda um recurso interessante da programação procedural nos Sistemas Gerenciadores de Banco de Dados (SGBD). Esse recurso envolve um conjunto ativo de registros (tuplas) retornados por uma consulta (SELECT) para a memória e não para a tela do usuário.\n\nPara sua resposta ser considerada correta ela deverá estar respeitando todas as regras de sintaxe e de semântica da língua portuguesa, caso contrário estará incorreta.",
+        phrase: "Um _______ lida com uma área de contexto na memória que recebeu dado(s) proveniente(s) de uma instrução SQL.",
+        correctAnswer: "cursor"
+      },
+      {
+        id: 15,
+        type: "text",
+        text: "[Programação Procedural no Servidor de Banco de Dados] É um tipo especial de procedimento armazenado, que é executado sempre que há uma tentativa de modificar os dados de uma tabela que é protegida por ele. Qual o nome desse recurso de programação do servidor de banco de dados? Informe o seu nome no singular e sem nenhum espaço em branco, completando a frase corretamente.",
+        phrase: "Esse tipo de recurso de programação do servidor de banco de dados é chamado de _______.",
+        correctAnswer: "trigger"
+      },
+      {
+        id: 16,
+        type: "text",
+        text: "[Programação Procedural no Servidor de Banco de Dados] Considerando a linguagem procedural do MySQL, em uma procedure ou function, a forma de declarar a variável 'cadastro' que representa um registro com todos os atributos da tabela Empregado seria? Complete a instrução para criar cadastro com o mesmo tipo de toda tupla de Empregado, sem usar nenhum espaço.",
+        phrase: "cadastro Empregado_______;",
+        correctAnswer: "%ROWTYPE"
+      },
+      {
+        id: 17,
+        text: "[Projeto Físico de Banco de Dados Relacional] Um conceito importante na área de Banco de Dados é o de Mapa de Acesso Lógico, chamado de MAL. Esse MAL corresponde ao instrumento em que o desenvolvedor especifica como as funções do sistema irão acessar a Modelagem dos Dados elaborada no Banco de Dados. Além de registrar informações sobre a quantidade de entidades, o MAL também pode apresentar dados sobre os relacionamentos, tipos dos atributos e até diagramas como Diagrama Lógico de Dados para o administrador do banco de dados averiguar a proposta a ser implementada.",
+        options: ["Verdadeiro", "Falso"],
         correctAnswer: 1
       },
       {
+        id: 18,
+        text: "[Projeto Físico de Banco de Dados Relacional] Instrumento interessante na área de Banco de Dados, o Mapa de Acesso Lógico, chamado de MAL, mas que deveria ser conhecido de BOM, pelo que permite ser realizado com mais consciência sobre as Bases de Dados.\n\nApesar de sua importância, vem sendo relegado por várias organizações, permitindo ao desenvolvedor especificar como as funções do sistema irão acessar a implementação proposta pela Modelagem de Dados, além de acompanhar registros dos dados de diferentes acessos, dados sobre a periodicidade desses acessos e execuções, qual o tipo de processamento a se executado entre outras informações.",
+        options: ["Verdadeiro", "Falso"],
+        correctAnswer: 0
+      },
+      {
+        id: 19,
+        type: "text",
+        text: "[Projeto Físico de Banco de Dados Relacional] Complete a frase a seguir com uma única expressão (sem espaços) no singular que a torne correta, envolvendo as características indicadas abaixo:\n\n+ Organiza a parte física realmente;\n+ Corresponde à organização lógica dos dados armazenados;\n+ Representam os recursos de armazenamento usados pelo Banco de Dados.",
+        phrase: "O projeto _______ de banco de dados se preocupa com a implementação da modelagem mais eficiente em sua execução e, consequentemente, no seu melhor uso.",
+        correctAnswer: "físico"
+      },
+      {
+        id: 20,
+        type: "text",
+        text: "[Projeto Físico de Banco de Dados Relacional] Observando a estrutura lógica de um banco de dados relacional, por exemplo o Oracle, que organiza sua estrutura de implementação física, escreva o NOME DO RECURSO em português correto, sem usar nenhum espaço em branco em sua resposta, que:\n\n+ Corresponde à menor unidade física transportável entre arquivos de dados e a memória do computador;\n+ É formado por Cabeçalho, Espaço Livre e Dados.",
+        phrase: "O _______ é a menor estrutura de armazenamento do Banco de Dados.",
+        correctAnswer: "bloco"
+      },
+      {
         id: 21,
-        text: "[Projeto Físico de Banco de Dados Relacional] O Particionamento (Partitioning) de tabelas serve para:",
+        text: "[Projeto Físico de Banco de Dados Relacional] Selecione qual opção, ou opções, NÃO corresponde(m) a recurso FÍSICO existente na implementação em uma máquina (equipamento servidor) para o Sistema Gerenciador de Banco de Dados Relacional (SGBDR) que tem boa organização, como Oracle, MySQL entre outros, para ser ágil e eficiente no processamento solicitado por seus diferentes tipos de usuários.",
         options: [
-          "Dividir tabelas muito grandes em partes menores e mais gerenciáveis, melhorando a performance.",
-          "Separar dados de clientes homens e mulheres.",
-          "Fazer com que o banco funcione sem internet.",
-          "Diminuir o tamanho dos índices."
+          "Tablespace",
+          "Database",
+          "Datafile",
+          "Segment"
+        ],
+        correctAnswer: 2
+      },
+      {
+        id: 22,
+        text: "[Projeto Físico de Banco de Dados Relacional] Diante das características relacionadas a seguir, selecione a opção que seja totalmente correspondente a estas características entre as disponíveis.\n\n+ Isolar informações para identificar a tabela ou tabelas em foco;\n+ Verificar volumes e particularidades de acesso, analisando a modelagem para identificar objetos do Banco de Dados (BD) que serão mais críticos no uso do BD;\n+ Quantidade de usuários concorrentes.",
+        options: [
+          "Relatório de Apoio do Projeto Físico",
+          "Mapa de Acesso Lógico (MAL)",
+          "Modelo Lógico de Dados",
+          "Modelagem do Banco de Dados"
         ],
         correctAnswer: 0
       },
       {
-        id: 22,
-        text: "[Projeto Físico de Banco de Dados Relacional] Na escolha dos Tipos de Dados (Data Types), qual a melhor prática?",
-        options: [
-          "Usar sempre VARCHAR(MAX) para não ter erro de tamanho.",
-          "Escolher o menor tipo de dado que suporte a informação de forma segura, para economizar espaço e melhorar a performance.",
-          "Usar apenas tipos numéricos.",
-          "Deixar que o usuário escolha o tipo no momento do cadastro."
-        ],
-        correctAnswer: 1
-      },
-      {
         id: 23,
-        text: "[Projeto Físico de Banco de Dados Relacional] O que são Views (Visões) no contexto do banco de dados físico?",
+        text: "[Projeto Físico de Banco de Dados Relacional] Selecione qual o nome da estrutura lógica que organiza um Banco de Dados Relacional e possui as seguintes características:\n\n+ Armazenam as linhas de dados associadas a tabelas ou clusters;\n+ É composto por um conjunto de extensões alocados para uma estrutura lógica;\n+ Existem vários tipos como de tabelas, índices e outros.",
         options: [
-          "Tabelas temporárias que são apagadas ao reiniciar o servidor.",
-          "Consultas salvas no banco de dados que agem como tabelas virtuais.",
-          "Telas do sistema onde o usuário insere dados.",
-          "Ferramentas para gerar relatórios em PDF."
+          "Extensão (extent)",
+          "Tablespace",
+          "Segment (segmento)",
+          "Database"
         ],
-        correctAnswer: 1
+        correctAnswer: 2
       },
       {
         id: 24,
-        text: "[Projeto Físico de Banco de Dados Relacional] Um Índice Clustered (Agrupado) se diferencia de um Non-Clustered (Não-Agrupado) porque:",
+        text: "[Projeto Físico de Banco de Dados Relacional] Assinale qual o significado dos arquivos classificados como Control File em um Banco de Dados Relacional, por exemplo, no Oracle.",
         options: [
-          "O Clustered determina a ordem física em que os dados são armazenados no disco.",
-          "O Clustered só pode ser usado em colunas de texto.",
-          "O Non-Clustered é mais rápido para tabelas pequenas.",
-          "Não há diferença prática entre eles."
+          "Metadados",
+          "Arquivo de Dados",
+          "Arquivo de LOG e recuperação.",
+          "Conceitual"
         ],
         correctAnswer: 0
       },
       {
         id: 25,
-        text: "[Projeto Físico de Banco de Dados Relacional] O uso excessivo de índices em uma tabela pode causar:",
+        text: "[Projeto Físico de Banco de Dados Relacional] Conhecendo um pouco mais os Sistemas Gerenciadores de Banco de Dados (SGBD) e sua organização, o estudo sobre tablespace aconteceu. Assim, selecione uma ou mais opções corretas que sejam relacionadas às características dos tablespaces no SGBD.",
         options: [
-          "Lentidão em operações de inserção, atualização e exclusão (INSERT, UPDATE, DELETE).",
-          "Corrupção dos dados.",
-          "Aumento da velocidade em todas as operações.",
-          "Desligamento do servidor."
+          "É constituído por nenhum, um ou mais arquivos.",
+          "Agrupa arquivos de dados que são armazenados pelo SGBD.",
+          "Um mesmo arquivo de dados pode pertencer a um ou mais tablespaces.",
+          "Um tablespace só pertencerá a uma única base de dados."
         ],
-        correctAnswer: 0
+        correctAnswer: [1, 3]
       },
       {
         id: 26,
-        text: "[Projeto Físico de Banco de Dados Relacional] O comando SQL para criar um índice é:",
+        text: "[Projeto Físico de Banco de Dados Relacional] Indique qual ou quais das decisões abaixo são possíveis de serem realizadas com segurança e adequadamente para o projeto físico de um banco de dados que será implementado por um projeto de banco de dados.",
         options: [
-          "ADD INDEX",
-          "CREATE INDEX",
-          "NEW INDEX",
-          "INSERT INDEX"
+          "Definir qual a chave primária e estrangeira entre as tabelas do projeto.",
+          "Decidir se a Integridade Referencial será garantida pelo SGBD ou pela aplicação.",
+          "Definir os índices convenientes a serem criados neste projeto.",
+          "Decidir os tipos de colunas adequados ao projeto."
         ],
-        correctAnswer: 1
+        correctAnswer: [1, 2, 3]
       },
       {
         id: 27,
-        text: "[Projeto Físico de Banco de Dados Relacional] Qual é o objetivo do gerenciamento de Tablespaces no projeto físico?",
+        text: "[Projeto Físico de Banco de Dados Relacional] Indique quais são as estruturas lógicas de um banco de dados relacional que permitem sua melhor organização na implementação física consequente.",
         options: [
-          "Organizar e alocar o espaço físico em disco onde os objetos do banco de dados (tabelas, índices) serão armazenados.",
-          "Controlar o número máximo de usuários logados.",
-          "Limitar a quantidade de caracteres em uma coluna.",
-          "Fazer o SGBD rodar em nuvem."
+          "Tablespace",
+          "Datafile",
+          "Extensão (extent)",
+          "Bloco do Sistema Operacional"
         ],
-        correctAnswer: 0
+        correctAnswer: [0, 2]
       }
     ]
   }
