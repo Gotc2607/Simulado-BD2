@@ -1288,5 +1288,95 @@ export const exams = [
         correctAnswer: [0, 2]
       }
     ]
+  },
+  {
+    id: "v5",
+    title: "Simulado 5 (V5)",
+    description: "Questões do Simulado 5 (V5) (10 questões)",
+    questions: [
+      {
+        id: 1,
+        text: "[Administração dos Dados] O dado é gerido em todo o seu ciclo de vida, principalmente quando ele está inserido nas operações de negócio e não mais apenas no ciclo de vida do desenvolvimento dos sistemas.",
+        options: ["Verdadeiro", "Falso"],
+        correctAnswer: 0
+      },
+      {
+        id: 2,
+        text: "[Administração dos Dados] A Data Sciense é a Ciência de Dados que geralmente envolve grande quantidade de dados e tem foco em análises para compreender o que aconteceu com a organização que a utiliza.",
+        options: ["Verdadeiro", "Falso"],
+        correctAnswer: 1
+      },
+      {
+        id: 3,
+        text: "[Administração dos Dados] (CESPE / CEBRASPE - 2008) Com base nos conceitos de Administração de Bancos de Dados, julgue os seguintes itens. A Administração de Dados está voltada para o planejamento conceitual e a organização dos recursos de dados. Por sua vez, a Administração de Banco de Dados está voltada para aspectos técnicos associados a um ambiente específico de um sistema de gerenciamento de banco de dados, aspectos estes relativos à operação e manutenção física de um conjunto de bancos de Dados.",
+        options: ["Verdadeiro", "Falso"],
+        correctAnswer: 0
+      },
+      {
+        id: 4,
+        text: "[Administração dos Dados] Escolha a opção que NÃO corresponde às funções da Administração dos Dados (ADD) no nível de SISTEMA.",
+        options: [
+          "Desenvolvimento de políticas e padrões a serem adotados nos dados.",
+          "Gerenciamento do Sistema Gerenciador de Banco de Dados (SGBD).",
+          "Otimização do SGBD buscando a sua melhor eficiência.",
+          "Solução de conflitos de dados."
+        ],
+        correctAnswer: 3
+      },
+      {
+        id: 5,
+        type: "text",
+        text: "[Administração dos Dados] O processo de analisar os concorrentes do setor (ou área), fazendo comparações entre as práticas do seu negócio com as estratégias e formas de trabalho adotadas pelos concorrentes e outros atores em um determinado cenário corresponde a uma técnica muito empregada por organizações, sendo interessante para a Administração dos Dados. Complete a frase respeitando as normas da língua portuguesa com uma única palavra e sem espaços, caso queira que sua resposta possa estar correta.",
+        phrase: "O _______ consiste na pesquisa e conhecimento profundo de quem são os concorrentes do setor e como eles trabalham.",
+        correctAnswer: "benchmarking"
+      },
+      {
+        id: 6,
+        type: "text",
+        text: "[Administração dos Dados] Reflita sobre a frase que deverá ser preenchida sem nenhum espaço, mas fazendo referência importante para a área de Banco de Dados usando somente uma das SIGLAS que complete esta frase CORRETAMENTE e no singular. Por exemplo: SGBD - Sistema Gerenciador de Banco de Dados; DBA - Administração de Banco de Dados; ADD - Administração de Dados.",
+        phrase: "A _______ abrange todo sistema de informação e NÃO apenas os de processamento de dados, sendo seu objetivo principal a estratégia de negócio e seus reflexos.",
+        correctAnswer: "ADD"
+      },
+      {
+        id: 7,
+        type: "text",
+        text: "[Administração dos Dados] Algumas das principais funções desse profissional de TI são: Garantir a segurança e integridade dos dados; Monitorar o desempenho do banco de dados; Controlar o acesso aos dados; Planejar e implementar a estrutura física e lógica do banco; Otimizar consultas.",
+        phrase: "O _______ Banco de Dados é o profissional responsável por gerenciar, manter e proteger os sistemas de banco de dados de uma organização.",
+        correctAnswer: "ADMINISTRADOR DE"
+      },
+      {
+        id: 8,
+        text: "[Administração dos Dados] Selecione a opção ou as opções que são provenientes de uma MÁ (ruim) Administração de Dados nas organizações.",
+        options: [
+          "Os dados podem estar incorretos ou incompletos no SGBD (Sistema Gerenciados de Banco de Dados).",
+          "Os dados necessários para as atividades da organização podem não estarem armazenados no SGBD.",
+          "Pode não existir uma forma de saber como localizar os dados quando são necessários, apesar de estarem no SGBD.",
+          "Alguns dados podem nunca serem inseridos no SGBD, sendo então perdidos ao possível aproveitamento da organização."
+        ],
+        correctAnswer: [0, 1, 2, 3]
+      },
+      {
+        id: 9,
+        text: "[Administração dos Dados] Estudando a Administração de Dados (AD ou ADD) e a Administração de Banco de Dados (DBA) nas Organizações, percebe-se que:",
+        options: [
+          "A ADD corresponde a um suporte da DBA.",
+          "A DBA corresponde a um suporte da ADD.",
+          "A ADD é orientada aos aspectos técnicos e físicos da gestão do banco de dados da organização.",
+          "A ADD atua como suporte à área de negócio focando seus objetivos nos aspectos lógicos da gestão de dados."
+        ],
+        correctAnswer: [1, 3]
+      },
+      {
+        id: 10,
+        text: "[Administração dos Dados] Selecione só as opções com afirmações corretas.\n1. A administração de base de dados visa à instalação, manutenção e uso do SGBD para atender requisitos predefinidos, ou seja, a implantação de estruturas de dados em plataformas de hardware e software.\n2. A administração de dados (ADD) tem como missão manter atual os modelos de dados corporativos e harmonizar os setores decorrentes da interpretação dos mesmos de forma a manter os modelos, as estruturas lógicas e físicas dos dados, mantendo-as consistentes de acordo com as regras de negócio definidas pela organização.",
+        options: [
+          "A afirmação 2 está correta.",
+          "A afirmação 1 está correta.",
+          "A afirmação 1 está incorreta.",
+          "A afirmação 2 está incorreta."
+        ],
+        correctAnswer: [0, 1]
+      }
+    ]
   }
 ];
