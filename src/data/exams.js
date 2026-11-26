@@ -1292,7 +1292,7 @@ export const exams = [
   {
     id: "v5",
     title: "Simulado 5 (V5)",
-    description: "Questões do Simulado 5 (V5) (10 questões)",
+    description: "Questões do Simulado 5 (V5) (21 questões)",
     questions: [
       {
         id: 1,
@@ -1374,6 +1374,109 @@ export const exams = [
           "A afirmação 1 está correta.",
           "A afirmação 1 está incorreta.",
           "A afirmação 2 está incorreta."
+        ],
+        correctAnswer: [0, 1]
+      },
+      {
+        id: 11,
+        text: "[Transações e Concorrência em Banco de Dados] Para analisar o processamento Concorrente em Banco de Dados por bloqueio é importante representar somente as duas situações existentes, geralmente, denominadas como de bloqueio Compartilhado (S) e Exclusivo (X).",
+        options: ["Verdadeiro", "Falso"],
+        correctAnswer: 1
+      },
+      {
+        id: 12,
+        text: "[Transações e Concorrência em Banco de Dados] (CESPE 2010) Um sistema de gerenciamento de bases de dados é o sistema que gera, opera e mantém bases de dados e, como tal, deve incluir todos os programas necessários para essa finalidade.",
+        options: ["Verdadeiro", "Falso"],
+        correctAnswer: 0
+      },
+      {
+        id: 13,
+        text: "[Transações e Concorrência em Banco de Dados] A garantia da manipulação adequada dos dados armazenados em uma base de dados é fornecida pelo Sistema Gerenciador de Banco de Dados (SGBD) associado a esta base de dados (BD).",
+        options: ["Verdadeiro", "Falso"],
+        correctAnswer: 0
+      },
+      {
+        id: 14,
+        type: "text",
+        text: "[Transações e Concorrência em Banco de Dados] Nos Sistemas Gerenciadores de Banco de Dados Relacionais (SGBDR) são fornecidos às organizações que os utilizam o controle centralizado de todos os seus dados. O funcionamento dos SGBDR é baseado no processamento de unidades lógicas de trabalho conhecidas como? Preencha a frase com uma única palavra (sem espaços) no plural e com a grafia correta em português, se deseja que sua resposta esteja certa.",
+        phrase: "O funcionamento dos SGBDR é baseado no processamento de _______, que correspondem as suas unidades lógicas de trabalho.",
+        correctAnswer: "transações"
+      },
+      {
+        id: 15,
+        text: "[Transações e Concorrência em Banco de Dados] Algumas técnicas ou lógicas foram estudadas sobre como os Sistemas Gerenciadores de Banco de Dados (SGBD) trabalham com o processamento concorrente em suas transações. Dentre as técnicas estudadas também foram abordadas algumas fragilidades ou dificuldades que o SGBD precisa prever e tratar, entre eles se destaca a anomalia DEADLOCK. Qual das técnicas estudadas é resistente ao DEADLOCK?",
+        options: [
+          "Esquemas de Multiversão",
+          "Agregação de itens de dados",
+          "Protocolo de Bloqueio",
+          "Ordenação por Timestamp"
+        ],
+        correctAnswer: 3
+      },
+      {
+        id: 16,
+        text: "[Transações e Concorrência em Banco de Dados] No contexto do processamento de transações de bancos de dados, suponha que uma transação Ta detém um bloqueio compartilhado no registro Ra e que uma transação Tb detém um bloqueio exclusivo no registro Rb. Nessas condições, analise as afirmativas e selecione só as corretas.\n\nA= Ta solicita um bloqueio exclusivo em Rb, ficando Ta em espera\nB= Tb solicita um bloqueio compartilhado em Ra e o obterá\nC= Tb solicita um bloqueio exclusivo em Ra, ficando Tb em espera\nD= Ta solicita um bloqueio compartilhado em Rb e o obterá.",
+        options: [
+          "As afirmativas A, B, C e D estão corretas.",
+          "Somente as afirmativas A, B e C estão corretas.",
+          "Somente as afirmativas A e B estão corretas.",
+          "Somente as afirmativas C e D estão corretas."
+        ],
+        correctAnswer: 1
+      },
+      {
+        id: 17,
+        text: "[Transações e Concorrência em Banco de Dados] Um analista decidiu implementar um sistema usando um SGBD Relacional. Nesse sistema, era necessário transferir uma quantia de dinheiro de uma conta de um correntista para outra conta de outro correntista. Entretanto, isso só pode ser feito por meio de 2 operações consecutivas. Temendo que uma interrupção qualquer no SGBD perdesse ou duplicasse a quantia, colocou as 2 operações em uma só transação. As transações nos SGBD têm várias propriedades, dentre as quais a garantia de realizar todas ou nenhuma das operações dentro da transação. Qual é essa propriedade?",
+        options: [
+          "Atomicidade",
+          "Durabilidade",
+          "Isolamento",
+          "Independência"
+        ],
+        correctAnswer: 0
+      },
+      {
+        id: 18,
+        text: "[Transações e Concorrência em Banco de Dados] Sobre transações e seus comandos na linguagem SQL, marque só a afirmativa verdadeira:\n\nA) Comandos COMMIT, ROLLBACK e DROP fazem parte do controle de transações do SQL;\nB) Comando ROLLBACK fecha o bloco da transação e indica que ela deve ser terminada, mas tudo que ela fez será descartado por algo errado que aconteceu e nada realizado por ela persistirá no BD;\nC) A atomicidade da transação garante que ela executa com sucesso todas suas operações ou, em caso de falha, desfaz apenas as operações já executadas que a causaram.",
+        options: [
+          "Apenas A.",
+          "Apenas A e B.",
+          "Apenas B.",
+          "Apenas B e C."
+        ],
+        correctAnswer: 2
+      },
+      {
+        id: 19,
+        text: "[Transações e Concorrência em Banco de Dados] Na representação das três transações 0, 1 e 2 pode ser observada a sequência de suas principais operações relacionadas a concorrência entre as três. Imagine que a transação zero (To) teve uma falha e será abortada, o que deverá acontecer com as transações um e dois desta escala. Selecione uma ou mais opções entre as possíveis.",
+        image: "./escalaConcorrenciaBD.png",
+        options: [
+          "Provocará o retorno em cascata de T1 e T2.",
+          "Provocará a efetivação de T1 e T2 porque não existe conflito entre as três transações.",
+          "Promoverá a efetivação de T2, que não tem escreva, mas retornará T1.",
+          "Abortará parcialmente To (só o escreva) e efetivará todas as operações de leia e também T1 e T2 totalmente."
+        ],
+        correctAnswer: [0]
+      },
+      {
+        id: 20,
+        text: "[Transações e Concorrência em Banco de Dados] O protocolo de bloqueio em duas fases permite que uma transação bloqueie um item de dado somente após desbloqueá-lo. No entanto, em um refinamento ao seu funcionamento básico de bloqueio em duas fases esse protocolo poderia realizar o que? Selecione a opção ou opções que este REFINAMENTO permitiria para este protocolo.",
+        options: [
+          "Na fase de Expansão a transação poderia promover um bloqueio compartilhado para exclusivo.",
+          "Na fase de Expansão a transação poderia obter bloqueios, mas não poderia realizar nenhum desbloqueio.",
+          "Na fase de Encolhimento a transação poderia liberar bloqueios, mas não conseguiria obter somente os bloqueios exclusivos.",
+          "Na fase de Encolhimento rebaixaria um bloqueio compartilhado para exclusivo."
+        ],
+        correctAnswer: [0]
+      },
+      {
+        id: 21,
+        text: "[Transações e Concorrência em Banco de Dados] Selecione a(s) afirmação(ões) correta(s) sobre TRANSAÇÃO no Sistema Gerenciador de Banco de Dados Relacional (SGBDR).\n\n1) Uma Transação inclui uma ou mais operações de acesso ao SGBDR, compreendendo inserir, deletar, modificar e consultar.\n2) Se operações contidas em uma transação são só de consultas, ela então é chamada de transação só de leitura, senão é chamada de leitura-escrita.\n3) Uma transação deve implementar ao menos 4 propriedades, da sigla ACIP: Atomicidade, Consistência, Isolamento, Persistência.",
+        options: [
+          "A afirmativa 2 está correta.",
+          "A afirmativa 1 está correta.",
+          "A afirmativa 3 está correta.",
+          "Todas as afirmativas estão incorretas."
         ],
         correctAnswer: [0, 1]
       }

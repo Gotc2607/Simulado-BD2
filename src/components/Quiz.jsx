@@ -120,6 +120,16 @@ const Quiz = ({ exam, onBack }) => {
         {isText && <div style={{ fontSize: '0.9rem', color: 'var(--primary)', marginTop: '0.5rem' }}>(Digite exatamente a palavra ou expressão solicitada)</div>}
       </div>
 
+      {currentQuestion.image && (
+        <div style={{ margin: '1rem 0', textAlign: 'center' }}>
+          <img
+            src={currentQuestion.image}
+            alt="Ilustração da questão"
+            style={{ maxWidth: '100%', borderRadius: '8px', background: '#fff', padding: '0.5rem' }}
+          />
+        </div>
+      )}
+
       {currentQuestion.phrase && (
         <div style={{ margin: '1rem 0', padding: '1.5rem', background: 'var(--surface-hover)', borderLeft: '4px solid var(--primary)', borderRadius: '4px', fontStyle: 'italic', fontSize: '1.2rem', color: 'var(--text)' }}>
           "{currentQuestion.phrase}"
