@@ -1321,7 +1321,7 @@ export const exams = [
           "Otimização do SGBD buscando a sua melhor eficiência.",
           "Solução de conflitos de dados."
         ],
-        correctAnswer: 3
+        correctAnswer: 2
       },
       {
         id: 5,
@@ -1341,8 +1341,8 @@ export const exams = [
         id: 7,
         type: "text",
         text: "[Administração dos Dados] Algumas das principais funções desse profissional de TI são: Garantir a segurança e integridade dos dados; Monitorar o desempenho do banco de dados; Controlar o acesso aos dados; Planejar e implementar a estrutura física e lógica do banco; Otimizar consultas.",
-        phrase: "O _______ Banco de Dados é o profissional responsável por gerenciar, manter e proteger os sistemas de banco de dados de uma organização.",
-        correctAnswer: "ADMINISTRADOR DE"
+        phrase: "O ADMINISTRADOR DE _______ é o profissional responsável por gerenciar, manter e proteger os sistemas de banco de dados de uma organização.",
+        correctAnswer: "Banco de Dados"
       },
       {
         id: 8,
@@ -1375,7 +1375,7 @@ export const exams = [
           "A afirmação 1 está incorreta.",
           "A afirmação 2 está incorreta."
         ],
-        correctAnswer: [0, 1]
+        correctAnswer: [1, 3]
       },
       {
         id: 11,
