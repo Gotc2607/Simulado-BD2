@@ -1481,5 +1481,315 @@ export const exams = [
         correctAnswer: [0, 1]
       }
     ]
+  },
+  {
+    id: "v6",
+    title: "Simulado 6 (V6)",
+    description: "Questões do Simulado 6 (V6) (34 questões)",
+    questions: [
+      {
+        id: 1,
+        text: "[Outras Tecnologias de Banco de Dados] As características inovadoras dos bancos de dados NoSQL facilitam um possível processo de migração para outro banco de dados.",
+        options: ["Verdadeiro", "Falso"],
+        correctAnswer: 1
+      },
+      {
+        id: 2,
+        text: "[Outras Tecnologias de Banco de Dados] As bases de dados NoSQL NÃO têm modelos flexíveis de armazenamento de dados.",
+        options: ["Verdadeiro", "Falso"],
+        correctAnswer: 1
+      },
+      {
+        id: 3,
+        text: "[Outras Tecnologias de Banco de Dados] Uma base de dados NoSQL usa linguagem SQL na apuração de suas consultas.",
+        options: ["Verdadeiro", "Falso"],
+        correctAnswer: 1
+      },
+      {
+        id: 4,
+        text: "[Outras Tecnologias de Banco de Dados] No que consiste o processo de fragmentação MISTA nos Banco de Dados Distribuídos?",
+        options: [
+          "Na fragmentação que envolve Banco de Dados diferentes, por exemplo, Oracle com MySQL, DB2 com PostGreSQL, entre outras combinações.",
+          "Na fragmentação que permite a cardinalidade entre diferentes tabelas entre bancos de dados diferentes.",
+          "Na fragmentação com cardinalidade que varia entre entidades conforme a regra de negócio envolvida na modelagem.",
+          "Na fragmentação que combina o tipo horizontal e vertical de fragmentação."
+        ],
+        correctAnswer: 3
+      },
+      {
+        id: 5,
+        text: "[Outras Tecnologias de Banco de Dados] A tecnologia de Banco de Dados Textual (SGBDT) é organizada em diferentes tipos de arquivos, estando entre os mais importantes o arquivo responsável por armazenar os registros no banco de dados realmente.\n\nSelecione entre as opções disponíveis qual seria a denominação deste tipo de arquivo que tem tal responsabilidade.",
+        options: [
+          "Arquivo Mestre",
+          "Arquivo de Metadados",
+          "Arquivo de Controle",
+          "Arquivo Invertido"
+        ],
+        correctAnswer: 3
+      },
+      {
+        id: 6,
+        text: "[Outras Tecnologias de Banco de Dados] Entre várias tecnologias existentes para Banco de Dados, analise as três vantagens relacionadas abaixo e selecione qual seria a tecnologia de Banco de Dados que as três estariam relacionadas como as principais vantagens dessa tecnologia.\n\n- Armazenamento de dados espaciais e descritivos integrados;\n- Capacidades avançadas de análise espacial;\n- Eficiência em operações de interoperabilidade e integração de dados multissensoriais.",
+        options: [
+          "Banco de Dados Temporal",
+          "Banco de Dados Geográfico",
+          "Banco de Dados Móveis",
+          "Banco de Dados de Colunas"
+        ],
+        correctAnswer: 1
+      },
+      {
+        id: 7,
+        text: "[Outras Tecnologias de Banco de Dados] Analise as afirmações e selecione qual entre elas seria verdadeira sobre a tecnologia de armazenamento de dados SEMIESTRUTURADOS.",
+        options: [
+          "São baseados em tabelas rígidas com esquemas predefinidos.",
+          "Usam documentos do tipo JSON ou XML para armazenar dados e suas descrições.",
+          "Não suportam consultas flexíveis ou dinâmicas.",
+          "Requerem um esquema fixo para todos os dados."
+        ],
+        correctAnswer: 1
+      },
+      {
+        id: 8,
+        text: "[Outras Tecnologias de Banco de Dados] Qual é a principal desvantagem dos bancos de dados colunares em operações de tuplas linha a linha?",
+        options: [
+          "Baixo desempenho em transações pequenas.",
+          "Armazenamento eficiente.",
+          "Alta latência em consultas analíticas.",
+          "Complexidade na compressão de dados."
+        ],
+        correctAnswer: 0
+      },
+      {
+        id: 9,
+        type: "text",
+        text: "[Outras Tecnologias de Banco de Dados] Diante dos estudos e características dos Bancos de Dados Dedutivos (SGBDDed), analise a afirmação a seguir e a complete corretamente, não usando nenhum espaço em branco em sua resposta e respeitando as regras gramaticais da Língua Portuguesa (concordância e sintaxe, principalmente).\n\nAs pesquisas ou consultas realizadas sobre a tecnologia dos Bancos de Dados Dedutivos (SGBDDed) geram os chamados p________.",
+        phrase: "Qual expressão muito comum na tecnologia dos SGBDDed completaria a frase anterior corretamente? Preencha-a aqui: _______",
+        correctAnswer: "predicados"
+      },
+      {
+        id: 10,
+        type: "text",
+        text: "[Outras Tecnologias de Banco de Dados] A tecnologia de Banco de Dados de Colunas (BD de Colunas) tem uma maneira única de trabalhar com as tuplas para não perder nenhum dado.\n\nAcerca dessa importante informação para os BD de Colunas, complete a frase a seguir, respeitando as regras gramaticais da Língua Portuguesa e não usando nenhum espaço em branco, além de sua resposta estar no plural para poder ser considerada correta.",
+        phrase: "A tecnologia de BD de Colunas utiliza _______ virtuais para localizar as tuplas associadas a cada coluna.",
+        correctAnswer: "identificadores"
+      },
+      {
+        id: 11,
+        type: "text",
+        text: "[Outras Tecnologias de Banco de Dados] Na tecnologia dos Bancos de Dados Orientados a Objetos existe um conceito importante relacionado à expressão (sigla) OID. Complete a frase abaixo com o exato significado desta sigla (OID) em sua linguagem natural (inglês), estando no singular, para que sua resposta possa ser considerada correta. Utilize somente um espaço em branco para separar cada palavra em sua resposta.",
+        phrase: "O significado de OID nos Bancos de Dados Orientados a Objetos é _______.",
+        correctAnswer: "Object Identifier"
+      },
+      {
+        id: 12,
+        type: "text",
+        text: "[Outras Tecnologias de Banco de Dados] Após o estudo sobre as tecnologias de banco de dados é solicitada a reflexão sobre os V's que são associados ao BIG DATA e as suas principais características. Complete a frase a seguir usando uma expressão em português no singular e sem espaço, correspondendo ela a um desses V's.",
+        phrase: "Uma característica importante entre os V's do BIG DATA que se refere à precisão dos dados é a _______.",
+        correctAnswer: "veracidade"
+      },
+      {
+        id: 13,
+        text: "[Outras Tecnologias de Banco de Dados] Quais são os principais DESAFIOS enfrentados no processamento e análise da tecnologia de BIG DATA?",
+        options: [
+          "Integração de dados de diferentes fontes e formatos.",
+          "Armazenamento e gerenciamento de grandes volumes de dados.",
+          "Escalabilidade e desempenho dos sistemas de processamento.",
+          "Interpretação e visualização das análises geradas/apuradas."
+        ],
+        correctAnswer: [0, 1, 2, 3]
+      },
+      {
+        id: 14,
+        text: "[Outras Tecnologias de Banco de Dados] Quais das seguintes afirmações correspondem a vantagens que estariam associadas aos DATA LAKES? Selecione somente a(s) vantagem(ns).",
+        options: [
+          "Alto custo de manutenção",
+          "Armazenamento escalável",
+          "Suporte para múltiplos formatos de dados",
+          "Estrutura rígida de dados"
+        ],
+        correctAnswer: [1, 2]
+      },
+      {
+        id: 15,
+        text: "[Estratégias e Modelagens Alternativas em Bancos de Dados] Os dados NÃO ESTRUTURADOS, também chamados de DESESTRUTURADOS, possuem como suas características particulares a estrutura irregular e embutida (misturada) nos dados.",
+        options: ["Verdadeiro", "Falso"],
+        correctAnswer: 1
+      },
+      {
+        id: 16,
+        text: "[Estratégias e Modelagens Alternativas em Bancos de Dados] Apurando as características dos tipos de dados diferentes é possível observar que somente os SEMIESTRUTURADOS possuem uma estrutura irregular, extensa e descritiva.",
+        options: ["Verdadeiro", "Falso"],
+        correctAnswer: 1
+      },
+      {
+        id: 17,
+        text: "[Estratégias e Modelagens Alternativas em Bancos de Dados] A expressão dos \"Quatro V's do Big Data\" (The Four V's of Big Data) corresponde a algumas das principais características da tecnologia do BIG DATA, fazendo referência a:\n\nVariedade;\nVeracidade;\nVolume e\nVersatilidade.",
+        options: ["Verdadeiro", "Falso"],
+        correctAnswer: 1
+      },
+      {
+        id: 18,
+        text: "[Estratégias e Modelagens Alternativas em Bancos de Dados] A estudante Ana Paula está matriculada na UnB.\n\nTal informação possui um agente interventor \"matriculada\" correspondendo a relação Material na Ontologia da Fundamentação.",
+        options: ["Verdadeiro", "Falso"],
+        correctAnswer: 0
+      },
+      {
+        id: 19,
+        text: "[Estratégias e Modelagens Alternativas em Bancos de Dados] Os depósitos de dados voltados para o processo decisório gerencial e que podem ser definidos como espécies de mesmo tipo e estrutura são chamados de?\n\nSelecione a opção mais correta para responder a questão acima entre as alternativas disponíveis a seguir.",
+        options: [
+          "Business Intelligence e Data Mining.",
+          "Data Mart e Data Warehouse.",
+          "Data Warehouse e Data Mining.",
+          "Data Mining e Data mart."
+        ],
+        correctAnswer: 1
+      },
+      {
+        id: 20,
+        text: "[Estratégias e Modelagens Alternativas em Bancos de Dados] Qual das alternativas abaixo descreve melhor o Data Mining ?",
+        options: [
+          "Mineração de dados com a intenção de extrair de uma base de dados algum \"conhecimento\".",
+          "É uma \"Mina de dados\", sendo uma base de dados que contém um grande amontoado de dados.",
+          "Mineração de datas com a intenção de catalogar manipulações realizadas sobre um bancos de dados (DML's e DDL's).",
+          "Mina que armazena e tem a responsabilidade de manipular datas (aspecto temporal) que descrevem as transações do banco de dados (LOGs)."
+        ],
+        correctAnswer: 0
+      },
+      {
+        id: 21,
+        text: "[Estratégias e Modelagens Alternativas em Bancos de Dados] Conhecendo um pouco sobre a tecnologia do Business Intelligence (B.I.) é possível compreender seus principais objetivos. Assim, selecione entre as alternativas apresentadas por esta questão qual seria a mais correta e significativa aos objetivos do B.I.",
+        options: [
+          "Aumentar a capacidade de acesso aos dados",
+          "Armazenar uma grande quantidade de dados",
+          "Aumentar a segurança dos dados de uma empresa",
+          "Ajudar na tomada de decisões de uma empresa"
+        ],
+        correctAnswer: 3
+      },
+      {
+        id: 22,
+        text: "[Estratégias e Modelagens Alternativas em Bancos de Dados] A variação de padrões para o armazenamento persistente de dados justifica o uso de qual tipo de banco de dados entre os que foram estudados nesta disciplina, uma vez que esses padrões representam estruturas diferentes, configurando um cenário típico de uso de uma dessas tecnologias para guardar esses dados de maneira mais segura e confiável.",
+        options: [
+          "Relacional",
+          "Orientado a objeto",
+          "Semi-estruturado",
+          "Distribuído"
+        ],
+        correctAnswer: 2
+      },
+      {
+        id: 23,
+        text: "[Estratégias e Modelagens Alternativas em Bancos de Dados] \"Não existe uma separação entre os dados e o esquema, estando contidos como dados os próprios esquemas\".\n\nA afirmação acima está mais relacionada a qual dos tipos de dados relacionados a seguir?",
+        options: [
+          "Semiestruturado",
+          "Estruturado",
+          "Não estruturado",
+          "A todos os tipos de dados."
+        ],
+        correctAnswer: 0
+      },
+      {
+        id: 24,
+        text: "[Estratégias e Modelagens Alternativas em Bancos de Dados] Observando aspectos fundamentais da Ontologia algumas propriedades são identificadas e relevantes em sua elaboração.\n\nA RIGIDEZ é uma delas e possui diferentes características. Assim, selecione qual dos exemplos abaixo corresponderia a uma abordagem da RIGIDEZ sendo SEMI-RÍGIDA.",
+        options: [
+          "O conceito de Pessoa, quando Ana não pode deixar de ser uma Pessoa enquanto ela existir.",
+          "O conceito Estudante, Ana pode deixar de ser Estudante, mas ela ainda continuará existindo.",
+          "O conceito Potável, a água límpida e também o suco de fruta natural.",
+          "O conceito Pai, José poderá um dia ser Pai, mas nunca deixará de ser Pessoa."
+        ],
+        correctAnswer: 2
+      },
+      {
+        id: 25,
+        text: "[Estratégias e Modelagens Alternativas em Bancos de Dados] A partir da informação abaixo, selecione a opção mais correta entre as alternativas apresentadas das propriedades da Ontologia da Fundamentação (OF).\n\nO estudante Belchior está matriculado na UnB.",
+        options: [
+          "Corresponde a propriedade de Rigidez rígida porque Belchior pode deixar de ser estudante e continuar existindo.",
+          "Corresponde a uma relação Material que possui o agente interventor \"matriculado\".",
+          "Corresponde a propriedade de Dependência Específica uma vez que se pode contar os indivíduos (estudantes).",
+          "Corresponde a uma relação Formal Externa entre Belchior e a UnB."
+        ],
+        correctAnswer: 1
+      },
+      {
+        id: 26,
+        text: "[Estratégias e Modelagens Alternativas em Bancos de Dados] A Unified Foundation Ontology (UFO) está organizada em algumas partes.\n\nSelecione qual ou quais das opções NÃO corresponderia a uma das partes da UFO.",
+        options: [
+          "Uma ontologia de relações.",
+          "Uma ontologia de entidades sociais.",
+          "Uma ontologia de indivíduos.",
+          "Uma ontologia de eventos."
+        ],
+        correctAnswer: [0]
+      },
+      {
+        id: 27,
+        text: "[Estratégias e Modelagens Alternativas em Bancos de Dados] A possibilidade de modelagens alternativas envolve várias propostas interessantes, entre elas a Ontologia.\n\nNo entanto, algumas confusões estão relacionadas às suas definições. Assim, selecione a opção ou opções que NÃO são características da Ontologia, ou que NÃO a define corretamente.",
+        options: [
+          "Conjuntos de conceitos associados a palavras-chave.",
+          "Esquemas de bancos de dados.",
+          "Acordo conceitual compartilhado, descrito formalmente.",
+          "Simples hierarquias."
+        ],
+        correctAnswer: [0, 1, 3]
+      },
+      {
+        id: 28,
+        text: "[Estratégias e Modelagens Alternativas em Bancos de Dados] A linguagem XML (eXtensible Markup Language) objetiva tratar conteúdo, diferentemente da linguagem HTML (Hypertext Markup Language) que trabalha a apresentação.\n\nSelecione a(s) opção(ões) que indicam VANTAGENS interessantes de empregar a XML para manipulação e armazenamento de dados.",
+        options: [
+          "Estrutura os dados para o armazenamento mais eficiente",
+          "Interoperabilidade",
+          "Modularidade e Reutilização",
+          "Extensibilidade"
+        ],
+        correctAnswer: [1, 2, 3]
+      },
+      {
+        id: 29,
+        text: "[Estratégias e Modelagens Alternativas em Bancos de Dados] FUNDATEC, 2023\n\nSobre Web Semântica, analise as assertivas abaixo e selecione somente as corretas.",
+        options: [
+          "É externa a World Wide Web com o objetivo de tornar a informação mais acessível e utilizável por humanos e máquinas.",
+          "Utiliza padrões e tecnologias como RDF e OWL para descrever e integrar dados e informações de diferentes fontes e domínios.",
+          "Oferece a possibilidade de fazer buscas mais precisas e relevantes, através de consultas que consideram o significado e o contexto dos dados.",
+          "Tem ênfase na gestão de conhecimento, tornando mais fácil a integração de informações em diferentes domínios de aplicação."
+        ],
+        correctAnswer: [1, 2, 3]
+      },
+      {
+        id: 30,
+        type: "text",
+        text: "[Estratégias e Modelagens Alternativas em Bancos de Dados] Complete a frase com uma palavra correta na Língua Portuguesa e sem usar nenhum espaço em branco, se desejar que sua resposta esteja correta.\n\nA expressão utilizada também deverá estar no plural e sem nenhum acento.",
+        phrase: "O Cientista de Dados é o profissional responsável por transformar _______ em informações, ou produtos de informações, em uma organização.",
+        correctAnswer: "dados"
+      },
+      {
+        id: 31,
+        type: "text",
+        text: "[Estratégias e Modelagens Alternativas em Bancos de Dados] Com uma abordagem inicial, que envolveu um estudo inicial sobre Ontologia, foi possível conhecer alguns aspectos importantes de sua fundamentação, principalmente explorando a Ontologia de Fundamentação (OF).\n\nAssim, compreenda a frase a seguir e a complete usando espaço somente onde for necessário para leitura adequada da frase a seguir. Tenha o cuidado na elaboração da frase correta para a língua Portuguesa, caso contrário a sua solução será considerada incorreta.",
+        phrase: "A Ontologia de Fundamentação pretende fornecer maior nível semântico do mundo para a _______ de dado domínio de conhecimento.",
+        correctAnswer: "Modelagem Conceitual"
+      },
+      {
+        id: 32,
+        type: "text",
+        text: "[Estratégias e Modelagens Alternativas em Bancos de Dados] Enquanto a web tradicional foi desenvolvida para ser entendida pelos usuários, a Web Semântica seria projetada para ser compreendida melhor pelas máquinas.\n\nPreencha a frase abaixo com uma única expressão (sem espaço) coerente que a completará corretamente, sem usar a forma plural e no qual a sua análise acontece quanto ao seu grau de Formalismo e ao aspecto Estrutural.",
+        phrase: "A _______ permite representar explicitamente a semântica dos dados, mostrando as relações entre os conceitos.",
+        correctAnswer: "Ontologia"
+      },
+      {
+        id: 33,
+        type: "text",
+        text: "[Estratégias e Modelagens Alternativas em Bancos de Dados] Analise o esclarecimento a seguir e complete a frase instrutiva corretamente para o tipo de dado mais pertinente.\n\nNão utilize nenhum espaço em branco ou qualquer caracter que não seja letra pertencente ao alfabeto em sua resposta para completar a frase correta na Língua Portuguesa e respeite o plural necessário para concordância correta da frase. Caso NÃO sejam respeitadas as regras de grafia indicadas e coerentes com a língua, sua resposta será considerada INCORRETA.",
+        phrase: "Os Dados _______ são indicados como sem esquema (schemaless) e autodescritivos.",
+        correctAnswer: "Semi-estruturados"
+      },
+      {
+        id: 34,
+        type: "text",
+        text: "[Estratégias e Modelagens Alternativas em Bancos de Dados] Complete a frase a seguir sem usar espaços em branco e respeitando as regras da sintaxe da Língua Portuguesa, após refletir sobre a afirmação:\n\n\"Criados de acordo com alguma conceitualização que descreve conceitos e seus estados ou situações\"",
+        phrase: "Importante para algumas áreas, inclusive para a Informática, pois produz artefatos relevantes a partir da Modelagem _______.",
+        correctAnswer: "Conceitual"
+      }
+    ]
   }
 ];
